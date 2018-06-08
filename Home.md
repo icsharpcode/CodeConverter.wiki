@@ -1,4 +1,4 @@
-Before performing any conversion, it's recommended to ensure you have no uncommitted changes in your [version control](https://git-scm.com/video/what-is-version-control) system. This will make it easy to see the result of the conversion, and discard any parts you don't want. You should also ensure your solution compiles in order to ensure maximum conversion accuracy.
+Before performing any conversion, it's recommended to ensure you have no uncommitted changes in your [version control](https://git-scm.com/video/what-is-version-control) system. This will make it easy to see the result of the conversion, and discard any parts you don't want. Ensure your solution compiles for maximum conversion accuracy.
 
 # Using the Visual Studio extension
 * Install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter)
