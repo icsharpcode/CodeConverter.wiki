@@ -36,7 +36,7 @@ Before performing any conversion, it's recommended to ensure you have no uncommi
 <img title="Selected text can be converted" alt="Selected text conversion context menu" src="https://github.com/icsharpcode/CodeConverter/raw/master/.github/img/vbToCsSelection.png"  width="80%" />
 </p>
 
-Alternatively you can use the online snippet converter: https://roslyncodeconverter.azurewebsites.net/
+Alternatively you can use the online snippet converter: https://codeconverter.icsharpcode.net/
 However, it is less accurate due to the lack of project context.
 
 ### Caveats
