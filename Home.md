@@ -1,7 +1,7 @@
 Before performing any conversion, it's recommended to ensure you have no uncommitted changes in your [version control](https://git-scm.com/video/what-is-version-control) system. This will make it easy to see the result of the conversion, and discard any parts you don't want. Ensure your solution compiles for maximum conversion accuracy.
 
 # Using the Visual Studio extension
-* Install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter) in VS 2017 **15.5.3** or above
+* Install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter) in VS2019 (or at minimum VS2017 15.5.3)
 * Open your solution in Visual Studio
 
 ## Converting whole project/solution
