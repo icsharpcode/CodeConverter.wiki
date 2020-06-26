@@ -1,4 +1,7 @@
-Before performing any conversion, it's recommended to ensure you have no uncommitted changes in your [version control](https://git-scm.com/video/what-is-version-control) system. This will make it easy to see the result of the conversion, and discard any parts you don't want. Ensure your solution compiles for maximum conversion accuracy.
+Before performing any conversion, it's recommended to:
+* Ensure you have no uncommitted changes in your [version control](https://git-scm.com/video/what-is-version-control) system. This will make it easy to see the result of the conversion, and discard any parts you don't want.
+* Ensure your solution compiles for maximum conversion accuracy.
+* Split out any files over about 5000 lines (using partial classes if needed). Converting two 5000 line files is usually significantly faster than converting one 10000 line file. This may be slightly less of an issue with the command line.
 
 Once your output is compiling, I'd recommend setting up a .editorconfig and using:
 [dotnet-format](https://github.com/dotnet/format) to format things the way you like.
@@ -43,5 +46,5 @@ Once your output is compiling, I'd recommend setting up a .editorconfig and usin
 Alternatively you can use the online snippet converter: https://codeconverter.icsharpcode.net/
 However, it is less accurate due to the lack of project context.
 
-### Caveats
-* Files outside the solution directory will not be converted
+## Cancelling
+Closing Visual Studio, or starting a new conversion cancels the in-progress conversion
