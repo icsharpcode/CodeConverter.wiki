@@ -16,6 +16,9 @@ Once your output is compiling, I'd recommend setting up a .editorconfig and usin
 * The Output window will show progress - it may seem to pause for several minutes at times on large projects.
 * At the end of the process you'll be given the choice to automatically update any references (from non-converted projects and the solution) to reference the now converted projects. Cancelling the process at this point will leave all original files intact, and converted projects/files on disk to be manually inspected.
 * When the conversion finishes, the Output window will show a summary of the conversion's success, and one of the converted files will be opened as an example.
+* Once you're happy with the resulting conversion, you may want to delete all files with ".vb" in their name recursively from a folder:
+  * In powershell: `Get-ChildItem -Recurse *.vb* | Remove-Item`
+  * Windows command line: `DEL /S /Q *.vb*`
 
 <img src="https://github.com/icsharpcode/CodeConverter/raw/master/.github/img/solution.png" width="33%" />
 <img src="https://github.com/icsharpcode/CodeConverter/raw/master/.github/img/vbToCsProject.png" width="33%" /> 
