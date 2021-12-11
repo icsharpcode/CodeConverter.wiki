@@ -1,3 +1,5 @@
+First, please read https://github.com/icsharpcode/CodeConverter/wiki#general-advice
+
 # Using the Visual Studio extension
 
 * Install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter) in VS2019+ (even free community edition is fine)
