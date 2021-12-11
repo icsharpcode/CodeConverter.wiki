@@ -60,7 +60,8 @@ Closing Visual Studio, or starting a new conversion cancels the in-progress conv
 
 # Using the command line
 
-> codeconv --help
+`dotnet tool install ICSharpCode.CodeConverter.codeconv --global`
+`codeconv --help`
 
 ```
 Usage: codeconv [options] <Source solution path>
