@@ -14,7 +14,7 @@ Once your output is compiling, I'd recommend setting up a .editorconfig and usin
 
 
 # Using the Visual Studio extension
-* Install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter) in VS2019 (or at minimum VS2017 15.7)
+* Install the [Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter) in VS2019+ (even free community edition is fine)
 * Open your solution in Visual Studio
 
 ## Converting whole project/solution
