@@ -16,7 +16,9 @@ Once your output is compiling, I'd recommend setting up a .editorconfig and usin
 
 ## VB - C#
 
+Consider turning Option Strict On and fixing any issues before conversion:
 * VB treats fields with an unspecified type as Object and generates all sorts of code behind the scenes to try to deal with that. If you know what type you need I'd recommend specifying it before conversion to improve the output. There are various automated fixup extensions which may help with this and other code improvements before/after conversion.
+* Late binding is difficult to convert to C# neatly and correctly
 
 ## C# - VB
 
