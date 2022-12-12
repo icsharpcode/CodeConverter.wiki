@@ -11,8 +11,14 @@ Before performing any conversion, it's recommended to:
   * If being on a branch isn't enough, and for whatever reasons you need to sweep the mess under the rug later, in git it's pretty straightforward using rebase (there's even an option in GitHub to squash rebase a branch).
 
 
-Once your output is compiling, I'd recommend setting up a .editorconfig and using:
+The first goal is to get the output compiling and commit it. Then to get the tests passing (and commit it), then to improve the code quality and simplify overly cautious converted code (e.g. extra null checks that you know aren't needed).
+
+## Code style
+
+I'd recommend setting up a .editorconfig and using:
 [dotnet-format](https://github.com/dotnet/format) to format things the way you like.
+
+JetBrains' ReSharper (which has a free trial) contains a structural find/replace that can be very useful for replacing one pattern with another. Otherwise Regex may be sufficient.
 
 ## VB - C#
 
