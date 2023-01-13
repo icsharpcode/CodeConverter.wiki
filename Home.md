@@ -26,6 +26,8 @@ Consider turning Option Strict On and fixing any issues before conversion:
 * VB treats fields with an unspecified type as Object and generates all sorts of code behind the scenes to try to deal with that. If you know what type you need I'd recommend specifying it before conversion to improve the output. There are various automated fixup extensions which may help with this and other code improvements before/after conversion.
 * Late binding is difficult to convert to C# neatly and correctly
 
+Old style website rather than Web app, try this https://github.com/icsharpcode/CodeConverter/issues/977#issuecomment-1381002321
+
 ## C# - VB
 
 In most cases, if you aren't absolutely sure it's right for your situation, I wouldn't recommend moving serious production code from C# to VB en masse.
