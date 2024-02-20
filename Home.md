@@ -21,6 +21,9 @@ Before performing any conversion, it's recommended to:
 
 The first goal is to get the output compiling and commit it. Then to get the tests passing (and commit it), then to improve the code quality and simplify overly cautious converted code (e.g. extra null checks that you know aren't needed).
 
+Advanced git usage tip: so that it's easily visible in git history if needed, you can actually do a commit where you rename the .vb files to .cs extension beforehand. 
+I.e. Do a recursive rename, commit, reset hard to previous commit, reset soft to rename commit, convert, commit.
+
 ## Code style
 
 I'd recommend setting up a .editorconfig and using:
