@@ -3,7 +3,7 @@
 Use? Yes. Just? Wouldn't recommend (Nov 2026).
 
 If you want to make the agent's diff smaller - i.e. cheaper and easier to check:
-* Convert, commit, *then* give your agent the input and output of the conversion and ask it to fix warnings, errors.
+* Convert, commit, *then* give your agent the input and output of the conversion and ask it to fix warnings & errors.
   * Only once it's working with green tests focus on style
 * Or, give the agent this page and the command line tool
 
