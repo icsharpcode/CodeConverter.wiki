@@ -1,6 +1,11 @@
 **Should I *just* use AI instead?**
-In late 2026 it's probably still more expensive, less accurate, and much harder to know what kind of issues are inconsistently introduced.
-But I would suggest giving your AI the input and output of the conversion, or access to the conversion tool and this markdown wiki page.
+
+Use? Yes. Just? Wouldn't recommend (Nov 2026).
+
+If you want to make the agent's diff smaller - i.e. cheaper and easier to check:
+* Convert, commit and then give your agent the input and output of the conversion.
+* Or, give the agent this page and the command line tool
+
 Contributions for a Code Converter skill that calls the CLI following the advice below are welcome.
 
 # High level advice
