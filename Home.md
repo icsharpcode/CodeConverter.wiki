@@ -1,4 +1,7 @@
-This converter creates code as close as possible to what the old code did. Even sane code can look messy when it's been converted, whereas hacky legacy code can look atrocious. You'll want to do a bunch of automated cleanups after conversion.
+**Should I *just* use AI instead?**
+In late 2026 it's probably still more expensive, less accurate, and much harder to know what kind of issues are inconsistently introduced.
+But I would suggest giving your AI the input and output of the conversion, or access to the conversion tool and this markdown wiki page.
+Contributions for a Code Converter skill that calls the CLI following the advice below are welcome.
 
 # High level advice
 
@@ -6,6 +9,8 @@ This converter creates code as close as possible to what the old code did. Even 
 * Commit every single thing you do - clear up after if needed
 * Expect to run the converter multiple times
 * For any project, but especially legacy projects with low/no tests, before you convert, add a bunch of extra characterization tests using something like [Verify](https://github.com/VerifyTests/Verify) to keep track of what a bunch of outputs look like and spot subtle changes in behaviour.
+
+Even though the aim is to keep code looking similar to the input, this converter ultimately creates code as close as possible to what the old code did. That means that even sane code can look messy when it's been converted, whereas hacky legacy code can look atrocious. You'll want to do a bunch of automated cleanups after conversion.
 
 # Process of converting
 
